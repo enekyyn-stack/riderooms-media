@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1024" height="1024" role="img" aria-label="Ride Rooms">
+  <defs><linearGradient id="rg" x1="0.05" y1="0.05" x2="0.95" y2="0.95"><stop offset="0" stop-color="#FF5A1F"/><stop offset="0.6" stop-color="#7A2CFF"/><stop offset="1" stop-color="#1F6BFF"/></linearGradient></defs>
+  <circle cx="50" cy="50" r="50" fill="url(#rg)"/>
+  <text x="45" y="72" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="64" fill="#FBF8F2">R</text>
+  <text x="69" y="44" text-anchor="middle" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="32" fill="#FBF8F2">2</text>
+</svg>
